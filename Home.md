@@ -16,6 +16,10 @@ Students tend to forget the notes and assignments given by lecturers during clas
 Data Loss: Since the app stores locally in a file, there is a risk of data loss if the file is accidentally deleted.
 Performance Issues- As the number of notes increase, the app's performance might degrade over time.
 
+ASSIGNMENT TWO
+https://ibb.co/ssHjznh
+
+
 
 
 
