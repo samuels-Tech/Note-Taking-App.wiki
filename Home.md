@@ -18,12 +18,10 @@ Performance Issues- As the number of notes increase, the app's performance might
 
 ASSIGNMENT TWO
 ### **architectural diagrams** 
-https://github.com/samuels-Tech/Note-Taking-App/blob/main/Use%20case%20diagram.png
-https://github.com/samuels-Tech/Note-Taking-App/blob/main/flow-chart%20-note%20taking%20app.png
-https://github.com/samuels-Tech/Note-Taking-App/blob/main/UML%20class%20diagrams.png
-https://github.com/samuels-Tech/Note-Taking-App/blob/main/UML%20DFD.png
-https://github.com/samuels-Tech/Note-Taking-App/blob/main/Sequence%20diagram%20(1).png
-
-
+![Class diagrams](https://github.com/samuels-Tech/Note-Taking-App/blob/main/UML%20class%20diagrams.png)
+![use case](https://github.com/samuels-Tech/Note-Taking-App/blob/main/Use%20case%20diagram.png)
+![flowchart](https://github.com/samuels-Tech/Note-Taking-App/blob/main/flow-chart%20-note%20taking%20app.png)
+![sequence diagrams](https://github.com/samuels-Tech/Note-Taking-App/blob/main/Sequence%20diagram%20(1).png)
+![DFD](https://github.com/samuels-Tech/Note-Taking-App/blob/main/UML%20DFD.png)
 
 
